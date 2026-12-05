@@ -1,7 +1,7 @@
 # chimeric-swarm-ota
 Chimeric Swarm Attestation for Secure OTA Updates A Zero-Trust, Behavior-Aware Distributed Update Validation Framework
 
-## 🧠 Overview
+## Overview
 
 Modern vehicles receive Over-The-Air (OTA) updates to improve functionality and fix issues. However, current systems rely heavily on digital signatures, which can fail if signing keys are compromised.
 
