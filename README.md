@@ -21,7 +21,7 @@ Chimeric Swarm OTA introduces a distributed, behavior-aware security model where
 
 ---
 
-## 💡 Solution
+## 💡 Solutions
 
 This project proposes a system that combines:
 - Fragmented update distribution  
