@@ -13,7 +13,7 @@ Chimeric Swarm OTA introduces a distributed, behavior-aware security model where
 
 ---
 
-## ⚠️ Problems
+## ⚠️ Problem
 
 - OTA systems are a high-value attack surface  
 - Signed updates can still be malicious  
